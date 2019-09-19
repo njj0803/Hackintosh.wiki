@@ -1,4 +1,4 @@
-![](https://s2.ax1x.com/2019/09/19/nLI4PO.png)Welcome to the Hackintosh wiki!
+Welcome to the Hackintosh wiki!
 自用黑苹果，持续更新
 # Hackintosh
 配置1 华硕B360M
@@ -15,7 +15,9 @@
 * [x] 声音正常
 * [x] USB2.0正常
 * [x] USB3.0正常
-
+![nLIWa6.png](https://s2.ax1x.com/2019/09/19/nLIWa6.png)
+![](https://s2.ax1x.com/2019/09/19/nLI4PO.png)
+![nLIfIK.png](https://s2.ax1x.com/2019/09/19/nLIfIK.png)
 配置2 Deskmini 310
 *     CPU：i3 8100
 *     硬盘：阿斯加特 NVME 500G
