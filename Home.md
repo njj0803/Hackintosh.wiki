@@ -32,3 +32,8 @@ Welcome to the Hackintosh wiki!
 * [x] 声音正常
 * [x] USB2.0正常
 * [x] USB3.0正常
+![nLLTt1.png](https://s2.ax1x.com/2019/09/19/nLLTt1.png)
+![nLL7fx.png](https://s2.ax1x.com/2019/09/19/nLL7fx.png)
+![nLLbp6.png](https://s2.ax1x.com/2019/09/19/nLLbp6.png)
+![nLLq1K.png](https://s2.ax1x.com/2019/09/19/nLLq1K.png)
+![nLLOXD.png](https://s2.ax1x.com/2019/09/19/nLLOXD.png)
