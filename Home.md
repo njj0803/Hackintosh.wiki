@@ -1,4 +1,4 @@
-Welcome to the Hackintosh wiki!
+![](https://s2.ax1x.com/2019/09/19/nLI4PO.png)Welcome to the Hackintosh wiki!
 自用黑苹果，持续更新
 # Hackintosh
 配置1 华硕B360M
